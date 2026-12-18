@@ -49,7 +49,8 @@ theorem action_derivative_{stem} (values : Spacetime → Nat → ℝ) (eta : Spa
                 + '\n'.join(bodies) + '\nend EFMWContinuum\n')
         (output / (chunk + '.lean')).write_text(text)
     (HERE / 'EFMWContinuum.lean').write_text(
-        'import EFMWContinuum.ScalarVariation\n' + ''.join(
+        'import EFMWContinuum.ScalarVariation\n'
+        'import EFMWContinuum.ChurchRosser\n' + ''.join(
             f'import EFMWContinuum.Generated.{c}\n' for c in sorted(chunks)))
     (HERE / 'certificate_index.json').write_text(json.dumps(index, indent=2) + '\n')
     print('Generated 360 real derivative and 360 scalar action derivative theorems.')
