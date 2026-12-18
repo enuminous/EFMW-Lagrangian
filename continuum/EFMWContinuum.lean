@@ -1,4 +1,5 @@
 import EFMWContinuum.ScalarVariation
+import EFMWContinuum.ChurchRosser
 import EFMWContinuum.Generated.Chunk00
 import EFMWContinuum.Generated.Chunk01
 import EFMWContinuum.Generated.Chunk02
